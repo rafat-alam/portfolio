@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rafat Alam — Full-stack developer</title>
+    <meta name="description" content="Projects, competitive programming and leadership at IIIT Bhopal by Rafat Alam.">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/navigation.js"></script>
+    <script defer src="js/particles.js"></script>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+
+      <!-- Mail -->
+      <symbol id="mail" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="3"/>
+        <path d="m3 6 9 7 9-7"/>
+      </symbol>
+
+      <!-- GitHub -->
+      <symbol id="git" viewBox="0 0 24 24">
+        <path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2.14c-3.21.7-3.89-1.36-3.89-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.18 1.77 1.18 1.03 1.77 2.7 1.26 3.36.96.11-.74.4-1.26.74-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .96-.31 3.16 1.18 1.88-.52 3.89-.52 5.76 0 2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.26 5.68.42.36.78 1.06.78 2.14v3.16c0 .31.21.67.79.56A11.5 11.5 0 0 0 12 .7Z"/>
+      </symbol>
+
+      <!-- LinkedIn -->
+      <symbol id="in" viewBox="0 0 24 24">
+        <path fill="currentColor" stroke="none" d="M3 2h18q1 0 1 1v18q0 1-1 1H3q-1 0-1-1V3q0-1 1-1Zm2 7v10h3V9Zm1.5-5a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 1 0 0-3.5ZM10 9v10h3v-5.4c0-2.7 3.1-2.9 3.1 0V19H19v-6c0-5.1-4.5-4.8-6-2.8V9Z" fill-rule="evenodd"/>
+      </symbol>
+    </svg>
+
+    <header>
+      <div class="wrap bar">
+        <a href="#home" aria-label="Rafat Alam home" class="logo"><svg viewBox="0 0 80 44"><path fill="currentColor" stroke="none" d="M11 3h24q16 0 10 14-3 8-13 9l6 15H26l-8-22h12q5 0 6-4t-5-4H9zm-4 16h10l-6 22H1zm31 22L62 3h11l6 38H68l-3-25-10 17h8l1 8z"/></svg></a>
+
+        <!-- Menu -->
+        <nav id="menu">
+          <a href="#home" class="active">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+        </nav>
+        <a class="talk" href="#contact"><svg><use href="#mail"/></svg>Let's talk</a>
+        <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Toggle menu">
+          <svg viewBox="0 0 24 24">
+            <path d="M2 7h20M2 16h20"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main>
+
+      <!-- Home -->
+      <section id="home">
+        <div class="wrap hero">
+          <div class="copy">
+            <div class="intro">
+              Hello, I'm
+            </div>
+            <h1>Rafat Alam<span>.</span></h1>
+            <div class="role">
+              Full-Stack Developer
+              <span class="cursor"></span>
+            </div>
+            <p>I study IT at IIIT Bhopal. I build tools for writers and programmers, and I’ve solved <a href="#achievements">1,250+ coding problems</a>.</p>
+            <div class="buttons">
+              <a href="#projects" class="btn primary">View projects</a>
+              <a class="btn" href="assets/Rafat-Alam.pdf" target="_blank"><svg viewBox="0 0 24 24"><path d="M14 2H5v20h14V7l-5-5v6h5M9 12h6m-6 4h6"/></svg>Résumé</a>
+            </div>
+            <div class="social">
+              <a aria-label="GitHub" href="https://github.com/rafat-alam"><svg><use href="#git"/></svg></a>
+              <a aria-label="LinkedIn" href="https://www.linkedin.com/in/rafatalam/"><svg><use href="#in"/></svg></a>
+              <a aria-label="Email Rafat" href="mailto:Rafat.Alam.RA@gmail.com"><svg><use href="#mail"/></svg></a>
+            </div>
+          </div>
+          <div class="art" aria-hidden="true">
+            <canvas>
+            </canvas>
+          </div>
+          <div class="base">
+            <a href="#projects"><i></i>Scroll to explore</a>
+            <button id="pause" aria-label="Pause animation">
+              <svg viewBox="0 0 24 24">
+                <path d="M9 6v12m6-12v12"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="wrap block">
+        <div class="heading">
+          <h2>Selected projects<span>.</span></h2>
+          <a href="https://github.com/rafat-alam"><svg><use href="#git"/></svg>GitHub profile</a>
+        </div>
+
+        <details open>
+          <summary>
+            <b>MDX Editor</b>
+            <time>Sep 2025 – Feb 2026</time>
+          </summary>
+          <article>
+            <p>
+              An AI-assisted editor that uses retrieval-augmented generation (RAG) to draw on content
+              in a repository.
+            </p>
+            <ul class="points">
+              <li>
+                I put over 85% of the business logic on the server to keep security checks and scaling
+                concerns separate from the editing interface.
+              </li>
+              <li>
+                The file and folder hierarchy supports concurrent users and over 1,000 content nodes per
+                repository. Metadata operations take under 100 ms.
+              </li>
+              <li>
+                Server-side rendering, caching and more efficient database queries simplified the client
+                and improved system reliability by 90%.
+              </li>
+            </ul>
+            <ul class="tags">
+              <li>Next.js</li>
+              <li>Auth.js</li>
+              <li>PostgreSQL</li>
+              <li>React.js</li>
+              <li>TypeScript</li>
+              <li>Tailwind CSS</li>
+            </ul>
+          </article>
+        </details>
+
+        <details open>
+          <summary>
+            <b>Rule-based Hindi to ISL Translator</b>
+            <time>Jan 2025 – Jun 2025</time>
+          </summary>
+          <article>
+            <p>A translator that turns written or spoken Hindi into Indian Sign Language (ISL) video.</p>
+            <ul class="points">
+              <li>
+                I used natural language processing to identify each word’s part of speech and dependency
+                parsing to determine how the words relate to each other.
+              </li>
+              <li>The rule-based translator achieved 91% accuracy across a range of sentence structures.</li>
+            </ul>
+            <ul class="tags">
+              <li>Python</li>
+              <li>Streamlit</li>
+              <li>Stanza NLP</li>
+              <li>PyIWN</li>
+              <li>Google Speech API</li>
+              <li>MoviePy</li>
+            </ul>
+          </article>
+        </details>
+
+        <details open>
+          <summary>
+            <b>NeatCode</b>
+            <time>Jan 2025 – Jun 2025</time>
+          </summary>
+          <article>
+            <p>
+              A competitive programming platform where organizers manage contests and participants
+              solve problems in a browser.
+            </p>
+            <ul class="points">
+              <li>
+                I built separate admin and user roles, contest creation and management, and public and
+                private groups.
+              </li>
+              <li>
+                I integrated the Monaco Code Editor for C++, Python and Java, and used Socket.IO for
+                real-time, one-to-one chat.
+              </li>
+              <li>I tested individual modules and checked how they worked together.</li>
+            </ul>
+            <ul class="tags">
+              <li>Next.js</li>
+              <li>Auth.js</li>
+              <li>MongoDB</li>
+              <li>Socket.IO</li>
+              <li>TypeScript</li>
+              <li>Tailwind CSS</li>
+            </ul>
+          </article>
+        </details>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" class="wrap block">
+        <h2>Experience &amp; leadership<span>.</span></h2>
+        <div class="row">
+          <div>
+            CODAME, IIIT Bhopal
+            <time>Oct 2025 – Sep 2026</time>
+            <address>Bhopal, Madhya Pradesh, India</address>
+          </div>
+          <div>
+            <h3>Competitive Programming Executive</h3>
+            <p>
+              For FLOC and Optigo, I wrote problem statements and test cases, then built generators
+              and validators for the contest data.
+            </p>
+            <p>
+              I mentored junior students in graph algorithms, dynamic programming and complexity
+              analysis. I also contributed problems to CODAME’s 30-day Problem of the Day (POTD)
+              challenge to help students build a daily practice habit.
+            </p>
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            AXIOS, IIIT Bhopal
+            <time>Oct 2025 – Sep 2026</time>
+            <address>Bhopal, Madhya Pradesh, India</address>
+          </div>
+          <div>
+            <h3>Assistant Web Development Lead</h3>
+            <p>
+              I co-organized Hackxios and maintained the event website so it could handle demand from
+              more than 1,500 participants.
+            </p>
+            <p>
+              Through web development initiatives and community outreach, I helped increase the club’s
+              influence by 35%.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Achievements -->
+      <section id="achievements" class="wrap block">
+        <h2>Competitive programming<span>.</span></h2>
+        <div class="score">
+          <strong>1,250+</strong>
+          <div>
+            coding problems solved
+            <br>
+            <a href="https://codolio.com/profile/rafat">View my Codolio profile</a>
+          </div>
+        </div>
+
+        <table aria-label="Competitive programming achievements">
+          <thead>
+            <tr>
+              <th>Platform</th>
+              <th>Peak rating</th>
+              <th>Best global rank</th>
+              <th>Top finishes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><a href="https://codeforces.com/profile/RAFAT_17">Codeforces</a></th>
+              <td data-label="Peak rating">1465 · Specialist</td>
+              <td data-label="Best global rank">1,915 · Div. 2</td>
+              <td data-label="Top finishes">10 times in the top 5,000</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="https://atcoder.jp/users/rafat">AtCoder</a></th>
+              <td data-label="Peak rating">883 · 6 Kyu</td>
+              <td data-label="Best global rank">2,034 · ABC</td>
+              <td data-label="Top finishes">12 times in the top 5,000</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="https://www.codechef.com/users/rafat_17">CodeChef</a></th>
+              <td data-label="Peak rating">1726 · 3 Star</td>
+              <td data-label="Best global rank">263 · Div. 2</td>
+              <td data-label="Top finishes">9 times in the top 500</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="https://leetcode.com/u/rafat_17/">LeetCode</a></th>
+              <td data-label="Peak rating">1764 · Knight</td>
+              <td data-label="Best global rank">1,639</td>
+              <td data-label="Top finishes">2 times in the top 2,000</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="wrap block">
+        <h2>About me<span>.</span></h2>
+        <div class="row">
+          <h3>Education</h3>
+          <div>
+            <h3>Indian Institute of Information Technology Bhopal</h3>
+            <p>Bachelor of Technology in Information Technology (IT)</p>
+            <time>Aug 2024 – Present</time>
+            <address>Bhopal, Madhya Pradesh, India</address>
+            <small>CGPA 8.26 / 10</small>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Relevant coursework</h3>
+          <p>
+            Artificial intelligence (AI), machine learning (ML), natural language processing (NLP),
+            data structures and algorithms (DSA), object-oriented programming (OOPS), database
+            management systems (DBMS), computer networks (CN), operating systems (OS), and computer
+            organization and architecture (COA).
+          </p>
+        </div>
+        <div class="row">
+          <h3>Languages</h3>
+          <p>Hindi · Native proficiency<br>English · Professional working proficiency</p>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="wrap block">
+        <h2>Skills<span>.</span></h2>
+        <div class="row skill">
+          <h3>Programming languages</h3>
+          <ul class="tags">
+            <li>C++</li>
+            <li>TypeScript</li>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>C</li>
+            <li>Java</li>
+            <li>SQL</li>
+            <li>Dart</li>
+          </ul>
+        </div>
+        <div class="row skill">
+          <h3>Frameworks</h3>
+          <ul class="tags">
+            <li>Next.js</li>
+            <li>React.js</li>
+            <li>Tailwind CSS</li>
+            <li>JUnit 5 (Jupiter)</li>
+            <li>Flutter</li>
+            <li>Express.js</li>
+          </ul>
+        </div>
+        <div class="row skill">
+          <h3>Libraries</h3>
+          <ul class="tags">
+            <li>NumPy</li>
+            <li>Pandas</li>
+            <li>Matplotlib</li>
+          </ul>
+        </div>
+        <div class="row skill">
+          <h3>Databases</h3>
+          <ul class="tags">
+            <li>PostgreSQL</li>
+            <li>MySQL</li>
+            <li>MongoDB</li>
+          </ul>
+        </div>
+        <div class="row skill">
+          <h3>Backend &amp; APIs</h3>
+          <ul class="tags">
+            <li>REST APIs</li>
+            <li>Socket.IO</li>
+            <li>Auth.js</li>
+            <li>Drizzle ORM</li>
+          </ul>
+        </div>
+        <div class="row skill">
+          <h3>Development tools</h3>
+          <ul class="tags">
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>Postman</li>
+            <li>JWT</li>
+            <li>Firebase</li>
+          </ul>
+        </div>
+        <div class="row skill">
+          <h3>Soft skills</h3>
+          <ul class="tags">
+            <li>Problem solving</li>
+            <li>Leadership</li>
+            <li>Teamwork</li>
+            <li>Effective communication</li>
+            <li>Event management</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <footer id="contact" class="wrap block">
+        <h2>Let's talk<span>.</span></h2>
+        <a href="mailto:Rafat.Alam.RA@gmail.com">Rafat.Alam.RA@gmail.com</a>
+        <address><a href="tel:+917617030576">+91 7617030576</a><br>Raebareli, Uttar Pradesh, India</address>
+        <div class="foot">
+          <a href="https://github.com/rafat-alam">GitHub</a>
+          <a href="https://www.linkedin.com/in/rafatalam/">LinkedIn</a>
+          <a href="assets/Rafat-Alam.pdf" download>Download résumé</a>
+          <a href="#home">Back to top</a>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>
